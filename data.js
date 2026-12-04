@@ -18,7 +18,7 @@ window.PORTFOLIO_DATA = {
   "experience": [
     {
       "id": "tlc",
-      "year": "2026 – nay",
+      "year": "01/2026 – nay",
       "org": "The Lovely Cup",
       "role": "Marketing Executive",
       "image": "assets/portrait-story.jpg",

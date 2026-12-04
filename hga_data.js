@@ -2,7 +2,7 @@ window.HGA_DATA = {
   "experience": [
     {
       "id": "EX001",
-      "year": "2025 – nay (cần xác nhận)",
+      "year": "01/2025 – 04/2026",
       "org": "Ren Bridal Studio",
       "role": "Freelance Marketing & Video Production",
       "image": "assets/ren-bridal.jpg",
@@ -21,7 +21,7 @@ window.HGA_DATA = {
     },
     {
       "id": "EX002",
-      "year": "07/2024 – 07/2025",
+      "year": "07/2024 – 06/2025",
       "org": "GOBRANDING",
       "role": "Marketing Executive (Media & Performance) · In-house",
       "image": "assets/gobranding.jpg",
@@ -44,7 +44,7 @@ window.HGA_DATA = {
     },
     {
       "id": "EX003",
-      "year": "08/2023 – 06/2024 (cần xác nhận)",
+      "year": "04/2023 – 07/2024",
       "org": "Huỳnh Gia Agri",
       "role": "Digital Marketing Staff",
       "image": "assets/huynh-gia-cover.jpg",
@@ -63,7 +63,7 @@ window.HGA_DATA = {
     },
     {
       "id": "EX004",
-      "year": "04/2023 – 08/2023",
+      "year": "02/2023 – 04/2023",
       "org": "Huỳnh Gia Agri",
       "role": "Thực tập sinh Marketing",
       "image": "assets/huynh-gia-cover.jpg",
@@ -88,7 +88,7 @@ window.HGA_DATA = {
       "title": "May Riêng Ngày Mình",
       "brand": "Ren Bridal Studio",
       "type": "Brand Campaign / KOC / Lead Generation",
-      "year": "2025 – nay",
+      "year": "01/2025 – 04/2026",
       "image": "assets/ren-bridal.jpg",
       "tagline": "Làm mới độ nhận diện với cặp đôi trẻ và tăng lịch thử váy xác nhận, booking có cọc.",
       "skills": [
@@ -1267,7 +1267,7 @@ window.HGA_DATA = {
       "published": true,
       "reviewStatus": "REVIEW",
       "case": {
-        "context": "GOBRANDING là agency SEO và Digital Marketing. Case tái dựng giai đoạn 07/2024–07/2025 cho hoạt động marketing in-house.",
+        "context": "GOBRANDING là agency SEO và Digital Marketing. Case tái dựng giai đoạn 07/2024–06/2025 cho hoạt động marketing in-house.",
         "problem": "Cần chuyển nhu cầu tìm kiếm dịch vụ SEO thành lead đủ chuẩn và phát triển cơ hội B2B theo ngành F&B.",
         "insight": "Giả thuyết: Trước khi duyệt ngân sách, doanh nghiệp muốn biết khách hàng tìm thấy họ bằng cách nào, sẽ làm gì tiếp và agency đo kết quả ra sao.\n\nNguồn insight: Hồ sơ nội bộ về SEO, GSC, social và quảng cáo. Proposal F&B và báo cáo iPOS.vn & Nestlé Professional 2024 cung cấp bối cảnh ngành. Insight cần kiểm thử.",
         "strategy": "Xây nhận diện bằng nội dung chuyên môn, thu nhu cầu qua SEO và Ads, rồi chuyển nhu cầu thành tư vấn và proposal. F&B có nhánh tiếp cận đối tác riêng.",
