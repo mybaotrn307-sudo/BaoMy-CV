@@ -1309,7 +1309,7 @@ window.HGA_DATA = {
         "strategy": "Big idea đề xuất: một nguồn hạt phục vụ sản xuất, biếu tặng và tiêu dùng hằng ngày. Search đón nhu cầu chủ động, Facebook tạo cân nhắc, owned media và sàn giúp khách hành động.",
         "execution": "08–11/2023 xây nền SEO/Haravan; 12/2023–01/2024 Hạt Trọn Vẹn; 02–04/2024 duy trì nhu cầu nguyên liệu; 04–05/2024 khai trương Sala; 06–07/2024 sale sàn và brief nội dung Trung thu.",
         "results": "Quà Tết: 70.403 impressions, 3.212 clicks, CTR 4,56%. Hạt điều: 43.679 impressions, 2.999 clicks, CTR 6,87%. Sala: 67.452 impressions / 811.973 VND.",
-        "learning": "Đọc B2B theo lead đủ chuẩn và báo giá. Đọc TMĐT theo đơn, doanh thu, ACOS. Đo Sala bằng mã tại quầy nếu triển khai. ROI +15% và SEO top 10 là số liệu từ slide dự án, chưa có dữ liệu gốc để đối chiếu.",
+        "learning": "Đọc B2B theo lead đủ chuẩn và báo giá. Đọc TMĐT theo đơn, doanh thu, ACOS. Đo Sala bằng mã tại quầy nếu triển khai. ROI +15% và SEO top 5 là số liệu từ slide dự án, chưa có dữ liệu gốc để đối chiếu.",
         "contribution": "Vai trò: thực hiện độc lập — một mình phụ trách từ lên kế hoạch, triển khai đến theo dõi và báo cáo kết quả.\n\nLập kế hoạch, nghiên cứu từ khóa, chạy Search/Meta, viết nội dung Tết và SEO, xây landing page, cập nhật Haravan, lên brief ảnh/banner/video.\n\nQuyết định cá nhân: Tách ý định mua sỉ/lẻ, chọn từ khóa phủ định, đối sánh và trang đích; thử creative và tệp khách theo địa bàn Sala.\n\nPhối hợp: Brief cho đội content/design/production. Phối hợp đối soát lead với Sales là đề xuất.\n\nNội dung social và tư liệu: xuống nhà máy tại Bình Dương để lên nội dung social (quy trình, kho, bài giá nguyên liệu); minigame hằng tháng cho Facebook và sàn TMĐT; bài ra mắt Thanh Hạt Dinh Dưỡng trong chiến dịch Tết. Ngoài ra còn có thiết kế ấn phẩm bằng Canva. Banner mời gian hàng sự kiện là tư liệu của công ty.\n\nĐầu ra: Kế hoạch Tết, bài Facebook, landing page, bộ từ khóa, báo cáo Ads, brief sale và yêu cầu sản xuất 19 video cho sàn."
       },
       "cover": {
@@ -1317,7 +1317,7 @@ window.HGA_DATA = {
         "label": "lượt click quảng cáo Search · Set Quà Tết 01/2024",
         "kind": "ACTUAL"
       },
-      "next": "Đối soát lead B2B với đội Sales, dùng mã tại quầy để đo khách Sala, và bổ sung dữ liệu gốc cho ROI và SEO top 10 trước khi dùng làm KPI nổi bật.",
+      "next": "Đối soát lead B2B với đội Sales, dùng mã tại quầy để đo khách Sala, và bổ sung dữ liệu gốc cho ROI và SEO top 5 trước khi dùng làm KPI nổi bật.",
       "media": [
         {
           "type": "image",
