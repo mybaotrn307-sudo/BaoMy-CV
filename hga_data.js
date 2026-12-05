@@ -4,7 +4,7 @@ window.HGA_DATA = {
       "id": "EX001",
       "year": "01/2025 – 04/2026",
       "org": "Ren Bridal Studio",
-      "role": "Freelance Marketing & Video Production",
+      "role": "Freelance Social & Content Marketing Executive",
       "image": "assets/ren-bridal.jpg",
       "summary": "Lên ý tưởng chiến dịch và kế hoạch nội dung Facebook, TikTok. Quản lý nội dung hai kênh TikTok, lên ý tưởng và viết kịch bản livestream ra mắt. Lập brief và kế hoạch booking KOL/KOC, phối hợp ê-kíp, trực tiếp tham gia quay, nhận footage, chọn cảnh, biên tập và dựng video ngắn. Theo dõi hiệu suất theo reach, engagement, leads và tin nhắn. Marketing social cho các bộ sưu tập mới, dự án ảnh mẫu pre-wedding tại Long Island Studio (HCM) và tìm người mẫu cho các thước phim quay chụp BST.",
       "skills": [
@@ -1249,7 +1249,7 @@ window.HGA_DATA = {
       "title": "Từ khóa đúng, cơ hội thật",
       "brand": "GOBRANDING",
       "type": "B2B Growth / SEO Lead Generation / Service Development",
-      "year": "2024",
+      "year": "2024 – 2025",
       "image": "assets/gobranding.jpg",
       "tagline": "Tạo lead SEO đạt chuẩn và mở cơ hội B2B cho gói F&B. Tên và khung chiến dịch là đề xuất hồi cứu.",
       "skills": [

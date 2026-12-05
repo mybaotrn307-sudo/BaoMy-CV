@@ -64,7 +64,7 @@ window.I18N = {
     en: { intro:'I combine strategic thinking, creative execution and data analysis to build marketing with clear goals.', role:'Marketing professional · Strategy × Creativity × Analytics', lookingFor:'Marketing Executive · Performance & Content' }
   },
   experience: {
-    EX001:{ role:'Freelance Marketing & Video Production', summary:'Planned campaign ideas and Facebook/TikTok content. Managed two TikTok channels, wrote the launch livestream script. Wrote KOL/KOC briefs and booking plans, coordinated the crew, took part in shooting, selected footage, edited and produced short videos. Tracked reach, engagement, leads and messages. Social marketing for new collections, the HCMC pre-wedding sample shoot at Long Island Studio, and model search for collection shoot films.' },
+    EX001:{ role:'Freelance Social & Content Marketing Executive', summary:'Planned campaign ideas and Facebook/TikTok content. Managed two TikTok channels, wrote the launch livestream script. Wrote KOL/KOC briefs and booking plans, coordinated the crew, took part in shooting, selected footage, edited and produced short videos. Tracked reach, engagement, leads and messages. Social marketing for new collections, the HCMC pre-wedding sample shoot at Long Island Studio, and model search for collection shoot films.' },
     EX002:{ role:'Marketing Executive (Media & Performance) · In-house', summary:'Planned SEO and social. Built the TikTok channel, wrote scripts, shot and edited. Ran Facebook Ads and Google Ads, allocated budget and tracked conversions. Developed the F&B Digital Marketing package, wrote the English proposal and negotiated directly with an overseas partner.' },
     EX003:{ role:'Digital Marketing Staff', summary:'Planned digital activity, budget and KPIs. Ran Google Search/Meta Ads, SEO, Haravan and Ladipage. Wrote content briefs for marketplaces and coordinated production.' },
     EX004:{ role:'Marketing Intern', summary:'Wrote articles and researched SEO keywords, researched Shopee keywords and Facebook groups, and planned flash sales.' },
@@ -82,7 +82,7 @@ window.I18N = {
         learning:'Track performance by showroom and lead source. Social figures are the combined result of all Ren channels, not split per KOC.' },
       next:'Attach lead source per showroom and per KOC to learn which channel actually produces fitting appointments; fix the measurement period for each KPI.' },
     CP002:{ title:'The Right Keyword, a Real Opportunity', tagline:'Generate qualified SEO leads and open B2B opportunities for the F&B package. The name and frame are a retrospective proposal.', type:'B2B Growth / SEO Lead Generation / Service Development', coverLabel:'English proposal · overseas partner negotiation',
-      case:{ context:'GOBRANDING is an SEO and digital marketing agency. This case reconstructs July 2024 – July 2025 for in-house marketing.',
+      case:{ context:'GOBRANDING is an SEO and digital marketing agency. This case reconstructs July 2024 – June 2025 for in-house marketing.',
         problem:'Turn search demand for SEO services into qualified leads and develop B2B opportunities in the F&B sector.',
         insight:'Hypothesis: before approving a budget, businesses want to know how customers find them, what happens next and how the agency measures results. To be tested.',
         strategy:'Build recognition with expert content, capture demand through SEO and Ads, then turn demand into consultations and proposals. F&B has its own partner approach.',
