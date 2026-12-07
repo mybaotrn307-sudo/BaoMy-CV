@@ -624,6 +624,105 @@ window.PORTFOLIO_DATA = {
       ]
     },
     {
+      "id": "tlc-workshop-dalatmilk",
+      "title": "Giải Pháp Pha Chế Cùng Dalatmilk – Workshop",
+      "brand": "The Lovely Cup",
+      "type": "Event",
+      "year": "2026",
+      "image": "assets/workshop/d02.jpg",
+      "tagline": "Workshop học viên · Dalatmilk × TLC · Thực hành pha chế",
+      "skills": [
+        "event",
+        "strategy"
+      ],
+      "published": true,
+      "case": {
+        "context": "Workshop thực hành miễn phí dành riêng cho học viên TLC cơ sở TP.HCM, hợp tác với Dalatmilk (thương hiệu đồng hành TH true NUT, TH true YOGURT), cả ngày thứ Sáu 18/09/2026 (08:30–16:30) tại TLC, 90C Võ Thị Sáu, P. Tân Định, TP.HCM. Số lượng có giới hạn, đăng ký qua form.",
+        "problem": "Tạo thêm giá trị cho học viên đang theo học tại TLC, đồng thời củng cố quan hệ với đối tác thương hiệu Dalatmilk.",
+        "insight": "Học viên barista muốn cập nhật xu hướng, công thức mới và cách ứng dụng sữa trong pha chế; quà tặng thiết thực từ thương hiệu làm tăng sức hút của workshop.",
+        "strategy": "Gói workshop thành \"một ngày thực hành\" với 3 lợi ích rõ ràng: ứng dụng các sản phẩm sữa trong pha chế, thực hành trực tiếp cùng chuyên gia F&B, khám phá công thức đồ uống mới và nhận quà tặng từ Dalatmilk. Giới hạn đối tượng và số lượng để tạo cảm giác ưu tiên cho học viên TLC.",
+        "execution": "Truyền thông và mở form đăng ký cho học viên TLC, phối hợp đội ngũ Dalatmilk chuẩn bị backdrop, quà tặng (túi tote, ly in thông điệp workshop), sản phẩm sữa dùng trong buổi thực hành và chứng nhận tham dự cho học viên.",
+        "results": "Workshop diễn ra trong 1 ngày (08:30–16:30) với phần demo và thực hành cùng chuyên gia, học viên nhận chứng nhận tham dự và quà tặng từ Dalatmilk.",
+        "learning": "Hợp tác với thương hiệu cung ứng giúp tổ chức workshop thực hành miễn phí cho học viên mà vẫn có quà tặng và nội dung chuyên môn thực tế.",
+        "contribution": "Vai trò: Marketing Executive của TLC, tham gia lên kế hoạch truyền thông và tổ chức workshop."
+      },
+      "metricGroup": "Giải Pháp Pha Chế Cùng Dalatmilk",
+      "cover": {
+        "big": "18/09",
+        "label": "Workshop Dalatmilk × TLC · miễn phí, dành riêng học viên TLC",
+        "kind": "ACTUAL"
+      },
+      "next": "Duy trì các buổi workshop cùng thương hiệu đối tác để giữ chân học viên và tạo nội dung truyền thông cho TLC.",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/workshop/d01.jpg",
+          "caption": "Thư mời workshop \"Giải pháp pha chế cùng Dalatmilk\"",
+          "caption_en": "Workshop invitation"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/d02.jpg",
+          "caption": "Ảnh chung học viên nhận chứng nhận và quà tặng",
+          "caption_en": "Students with certificates and gifts"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/d03.jpg",
+          "caption": "Toàn cảnh lớp thực hành tại TLC",
+          "caption_en": "The practice class at TLC"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/d04.jpg",
+          "caption": "Chuyên gia hướng dẫn kỹ thuật pha chế với sữa",
+          "caption_en": "Expert guiding milk-based brewing techniques"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/d05.jpg",
+          "caption": "Phần hướng dẫn đánh sữa đúng chuẩn trên màn hình",
+          "caption_en": "Slide on proper milk steaming"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/d06.jpg",
+          "caption": "Chuyên gia demo cho học viên quan sát",
+          "caption_en": "Expert demo for students"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/d07.jpg",
+          "caption": "Backdrop \"Giải pháp pha chế cùng Dalatmilk\"",
+          "caption_en": "\"Brewing solutions with Dalatmilk\" backdrop"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/d08.jpg",
+          "caption": "Hai barista hướng dẫn cạnh backdrop",
+          "caption_en": "Two baristas at the backdrop"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/d09.jpg",
+          "caption": "Học viên nhận quà từ Dalatmilk",
+          "caption_en": "Students receiving Dalatmilk gifts"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/d10.jpg",
+          "caption": "Quà tặng: túi tote và ly in thông điệp workshop",
+          "caption_en": "Gifts: tote bags and mugs"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/d11.jpg",
+          "caption": "Các sản phẩm sữa dùng trong buổi thực hành",
+          "caption_en": "Dairy products used in the session"
+        }
+      ]
+    },
+    {
       "id": "tlc-growth",
       "title": "TLC Paid Media & Nguồn học viên",
       "brand": "The Lovely Cup",
