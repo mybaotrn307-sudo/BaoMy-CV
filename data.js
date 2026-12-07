@@ -641,10 +641,10 @@ window.PORTFOLIO_DATA = {
         "problem": "Tạo thêm giá trị cho học viên đang theo học tại TLC, đồng thời củng cố quan hệ với đối tác thương hiệu Dalatmilk.",
         "insight": "Học viên barista muốn cập nhật xu hướng, công thức mới và cách ứng dụng sữa trong pha chế; quà tặng thiết thực từ thương hiệu làm tăng sức hút của workshop.",
         "strategy": "Gói workshop thành \"một ngày thực hành\" với 3 lợi ích rõ ràng: ứng dụng các sản phẩm sữa trong pha chế, thực hành trực tiếp cùng chuyên gia F&B, khám phá công thức đồ uống mới và nhận quà tặng từ Dalatmilk. Giới hạn đối tượng và số lượng để tạo cảm giác ưu tiên cho học viên TLC.",
-        "execution": "Truyền thông và mở form đăng ký cho học viên TLC, phối hợp đội ngũ Dalatmilk chuẩn bị backdrop, quà tặng (túi tote, ly in thông điệp workshop), sản phẩm sữa dùng trong buổi thực hành và chứng nhận tham dự cho học viên.",
+        "execution": "Hỗ trợ bố trí không gian dựng workshop; kiểm tra số lượng học viên với bộ phận CS và trainers để xếp ngày tổ chức; truyền thông đa nền tảng trên các kênh social của TLC.",
         "results": "15/15 học viên TLC tham dự đủ. Workshop diễn ra trong 1 ngày (08:30–16:30) với phần demo và thực hành cùng chuyên gia; học viên nhận chứng nhận tham dự và quà tặng từ Dalatmilk.",
         "learning": "Hợp tác với thương hiệu cung ứng giúp tổ chức workshop thực hành miễn phí cho học viên mà vẫn có quà tặng và nội dung chuyên môn thực tế.",
-        "contribution": "Vai trò: Marketing Executive của TLC, tham gia lên kế hoạch truyền thông và tổ chức workshop."
+        "contribution": "Vai trò: Marketing Executive của TLC.\n\nHỗ trợ bố trí chỗ dựng workshop; phối hợp bộ phận CS và trainers kiểm tra số lượng học viên để xếp ngày; truyền thông social đa nền tảng của TLC."
       },
       "metricGroup": "Giải Pháp Pha Chế Cùng Dalatmilk",
       "cover": {
