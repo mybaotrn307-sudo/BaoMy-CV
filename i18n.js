@@ -110,7 +110,7 @@ window.I18N = {
         results:'122 registrations; 119 attendees; 113 unique phone numbers; 63 asked for consultation; 53 self-reported Facebook.',
         contribution:'Role: independent — sole owner from planning to tracking and reporting.\n\nPlanned registration drive, consolidated forms, classified registration sources and analysed consultation demand. Outputs: lead summary sheet and workshop results report.',
         learning:'A consistent lead-identification rule is needed to trace registration, attendance and consultation.' },
-      next:'Add a check-in column and a lead-identification rule to measure conversion from registration to actual attendance.' },
+      next:'Align a lead-identification rule to trace conversion from registration to attendance to consultation.' },
     'tlc-ads':{ title:'TLC Paid Media Snapshot', tagline:'Meta Ads · Campaign Reporting', type:'Paid Ads', coverLabel:'conversations started · Meta Ads 01/04/2026',
       case:{ context:'TLC ad report dated 01/04/2026.',
         problem:'Consolidate spend and results on the ad platform.',
