@@ -508,7 +508,7 @@ window.PORTFOLIO_DATA = {
       ],
       "published": true,
       "case": {
-        "context": "Workshop nhỏ tại The Lovely Cup O' Coffee, 09:00–12:00 Chủ nhật 10/05/2026, phối hợp AECC, NIET Group và Charlton Brown. Dành cho người đang quan tâm Visa 462, du học hoặc hành trình học tập – làm việc tại Úc. Phí 60.000đ/người; kế hoạch 15–20 người tham gia.",
+        "context": "Workshop nhỏ tại The Lovely Cup O' Coffee (15/3 Bà Lê Chân, P. Tân Định, Q.1, TP.HCM), 09:00–12:00 Chủ nhật 10/05/2026, phối hợp AECC, NIET Group và Charlton Brown. Dành cho người đang quan tâm Visa 462, du học hoặc hành trình học tập – làm việc tại Úc. Phí 60.000đ/người; kế hoạch 15–20 người tham gia.",
         "problem": "Thu hút đúng nhóm người chuẩn bị sang Úc đến TLC, tạo kết nối với các đơn vị tư vấn du học và giới thiệu khóa barista dành cho du học sinh.",
         "insight": "Người quan tâm Visa 462 cần thông tin thực tế về hồ sơ, ngành học và việc làm trước khi bay. Quyền lợi cụ thể (5 suất hỗ trợ nộp Visa 462, miễn phí dịch vụ hồ sơ, cẩm nang du học) là lý do để họ đăng ký.",
         "strategy": "Gộp 4 nội dung vào một buổi: chia sẻ thực tế về Visa 462 và Working Holiday (Ms. Trân Huỳnh), định hướng ngành học và pathway (Ms. Thùy Lê, NIET Group), tư vấn lộ trình học tập – làm việc (Mr. Long Le, Branch Head AECC HCM), và văn hoá cà phê Việt Nam – Úc cùng TLC (demo 5–8 món thức uống). Thêm minigame Kahoot, networking, quà từ đơn vị đồng hành và welcome drink cho khách check-in.",
@@ -596,6 +596,18 @@ window.PORTFOLIO_DATA = {
           "src": "assets/workshop/v12.jpg",
           "caption": "Khu vực check-in",
           "caption_en": "Check-in area"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/v15.jpg",
+          "caption": "Bảo My tại khu vực check-in",
+          "caption_en": "Bảo My at the check-in area"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/v16.jpg",
+          "caption": "Bảo My phụ trách check-in cho người tham dự",
+          "caption_en": "Bảo My handling attendee check-in"
         },
         {
           "type": "image",
