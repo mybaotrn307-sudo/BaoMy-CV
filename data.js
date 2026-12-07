@@ -642,14 +642,14 @@ window.PORTFOLIO_DATA = {
         "insight": "Học viên barista muốn cập nhật xu hướng, công thức mới và cách ứng dụng sữa trong pha chế; quà tặng thiết thực từ thương hiệu làm tăng sức hút của workshop.",
         "strategy": "Gói workshop thành \"một ngày thực hành\" với 3 lợi ích rõ ràng: ứng dụng các sản phẩm sữa trong pha chế, thực hành trực tiếp cùng chuyên gia F&B, khám phá công thức đồ uống mới và nhận quà tặng từ Dalatmilk. Giới hạn đối tượng và số lượng để tạo cảm giác ưu tiên cho học viên TLC.",
         "execution": "Truyền thông và mở form đăng ký cho học viên TLC, phối hợp đội ngũ Dalatmilk chuẩn bị backdrop, quà tặng (túi tote, ly in thông điệp workshop), sản phẩm sữa dùng trong buổi thực hành và chứng nhận tham dự cho học viên.",
-        "results": "Workshop diễn ra trong 1 ngày (08:30–16:30) với phần demo và thực hành cùng chuyên gia, học viên nhận chứng nhận tham dự và quà tặng từ Dalatmilk.",
+        "results": "15/15 học viên TLC tham dự đủ. Workshop diễn ra trong 1 ngày (08:30–16:30) với phần demo và thực hành cùng chuyên gia; học viên nhận chứng nhận tham dự và quà tặng từ Dalatmilk.",
         "learning": "Hợp tác với thương hiệu cung ứng giúp tổ chức workshop thực hành miễn phí cho học viên mà vẫn có quà tặng và nội dung chuyên môn thực tế.",
         "contribution": "Vai trò: Marketing Executive của TLC, tham gia lên kế hoạch truyền thông và tổ chức workshop."
       },
       "metricGroup": "Giải Pháp Pha Chế Cùng Dalatmilk",
       "cover": {
-        "big": "18/09",
-        "label": "Workshop Dalatmilk × TLC · miễn phí, dành riêng học viên TLC",
+        "big": "15/15",
+        "label": "học viên TLC tham dự đủ · workshop Dalatmilk × TLC",
         "kind": "ACTUAL"
       },
       "next": "Duy trì các buổi workshop cùng thương hiệu đối tác để giữ chân học viên và tạo nội dung truyền thông cho TLC.",
@@ -788,6 +788,20 @@ window.PORTFOLIO_DATA = {
     }
   ],
   "metrics": [
+    {
+      "id": "wsdm-att",
+      "brand": "The Lovely Cup",
+      "campaign": "Giải Pháp Pha Chế Cùng Dalatmilk",
+      "channel": "Event",
+      "label": "Attendees",
+      "value": 15,
+      "unit": "học viên",
+      "source": "Số liệu do Bảo My cung cấp",
+      "period": "18/09/2026",
+      "status": "Source-reported",
+      "description": "15/15 học viên TLC đăng ký tham dự đủ.",
+      "projectId": "tlc-workshop-dalatmilk"
+    },
     {
       "id": "ws462-att",
       "brand": "The Lovely Cup",
