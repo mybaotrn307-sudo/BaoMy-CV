@@ -495,6 +495,123 @@ window.PORTFOLIO_DATA = {
       ]
     },
     {
+      "id": "tlc-workshop-462",
+      "title": "Gỡ Rối Visa 462 – Workshop",
+      "brand": "The Lovely Cup",
+      "type": "Event",
+      "year": "2026",
+      "image": "assets/workshop/v02.jpg",
+      "tagline": "Workshop nhỏ · Visa 462 · Định hướng học tập – làm việc tại Úc",
+      "skills": [
+        "event",
+        "strategy"
+      ],
+      "published": true,
+      "case": {
+        "context": "Workshop nhỏ tại The Lovely Cup O' Coffee, 09:00–12:00 Chủ nhật 10/05/2026, phối hợp AECC, NIET Group và Charlton Brown. Dành cho người đang quan tâm Visa 462, du học hoặc hành trình học tập – làm việc tại Úc. Phí 60.000đ/người; kế hoạch 15–20 người tham gia.",
+        "problem": "Thu hút đúng nhóm người chuẩn bị sang Úc đến TLC, tạo kết nối với các đơn vị tư vấn du học và giới thiệu khóa barista dành cho du học sinh.",
+        "insight": "Người quan tâm Visa 462 cần thông tin thực tế về hồ sơ, ngành học và việc làm trước khi bay. Quyền lợi cụ thể (5 suất hỗ trợ nộp Visa 462, miễn phí dịch vụ hồ sơ, cẩm nang du học) là lý do để họ đăng ký.",
+        "strategy": "Gộp 4 nội dung vào một buổi: chia sẻ thực tế về Visa 462 và Working Holiday (Ms. Trân Huỳnh), định hướng ngành học và pathway (Ms. Thùy Lê, NIET Group), tư vấn lộ trình học tập – làm việc (Mr. Long Le, Branch Head AECC HCM), và văn hoá cà phê Việt Nam – Úc cùng TLC (demo 5–8 món thức uống). Thêm minigame Kahoot, networking, quà từ đơn vị đồng hành và welcome drink cho khách check-in.",
+        "execution": "Thiết kế poster và nội dung truyền thông, mở form đăng ký qua QR, lập khu vực check-in và bố trí bàn tư vấn của các đơn vị đồng hành, tổ chức chương trình theo kịch bản trong buổi sáng.",
+        "results": "17 người tham dự (kế hoạch 15–20 người).",
+        "learning": "Workshop quy mô nhỏ đạt đúng kế hoạch người tham dự và tạo được kết nối trực tiếp giữa người học, đơn vị tư vấn và TLC.",
+        "contribution": "Vai trò: Marketing Executive của TLC, tham gia lên kế hoạch truyền thông và tổ chức workshop."
+      },
+      "metricGroup": "Gỡ Rối Visa 462",
+      "cover": {
+        "big": "17",
+        "label": "người tham dự (kế hoạch 15–20 người)",
+        "kind": "ACTUAL"
+      },
+      "next": "Duy trì chuỗi workshop nhỏ phối hợp với đơn vị tư vấn để vừa tạo giá trị cho người học vừa nuôi nguồn lead khóa barista.",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/workshop/v01.jpg",
+          "caption": "Poster workshop \"Gỡ rối Visa 462\"",
+          "caption_en": "Workshop poster"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/v02.jpg",
+          "caption": "Ảnh chung cả lớp cùng diễn giả và đơn vị đồng hành",
+          "caption_en": "Group photo with speakers and partners"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/v03.jpg",
+          "caption": "Ban tổ chức và đại diện đơn vị đồng hành",
+          "caption_en": "Team and partner representatives"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/v04.jpg",
+          "caption": "Ba diễn giả của workshop",
+          "caption_en": "The three speakers"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/v05.jpg",
+          "caption": "Chia sẻ về Visa 462 & cuộc sống ở Úc",
+          "caption_en": "Sharing on the 462 visa and life in Australia"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/v06.jpg",
+          "caption": "Chia sẻ về ngành học và pathway tại Úc",
+          "caption_en": "Study fields and pathways in Australia"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/v07.jpg",
+          "caption": "Tư vấn lộ trình học tập – làm việc tại Úc",
+          "caption_en": "Study-and-work pathway advice"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/v08.jpg",
+          "caption": "TLC giới thiệu văn hoá cà phê và kỹ năng barista",
+          "caption_en": "TLC presenting coffee culture and barista skills"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/v09.jpg",
+          "caption": "Hoạt động của đội TLC trong workshop",
+          "caption_en": "TLC team during the workshop"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/v10.jpg",
+          "caption": "Người tham dự trao đổi trực tiếp với tư vấn viên",
+          "caption_en": "Attendees talking directly with advisers"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/v11.jpg",
+          "caption": "Tư vấn hồ sơ tại bàn đơn vị đồng hành",
+          "caption_en": "Application advice at the partner table"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/v12.jpg",
+          "caption": "Khu vực check-in",
+          "caption_en": "Check-in area"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/v13.jpg",
+          "caption": "Cẩm nang du học Úc và quà từ đơn vị đồng hành",
+          "caption_en": "Study-in-Australia handbooks and gifts"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/v14.jpg",
+          "caption": "Tờ rơi giới thiệu khóa barista du học sinh của TLC",
+          "caption_en": "TLC study-abroad barista leaflets"
+        }
+      ]
+    },
+    {
       "id": "tlc-growth",
       "title": "TLC Paid Media & Nguồn học viên",
       "brand": "The Lovely Cup",
@@ -560,6 +677,20 @@ window.PORTFOLIO_DATA = {
     }
   ],
   "metrics": [
+    {
+      "id": "ws462-att",
+      "brand": "The Lovely Cup",
+      "campaign": "Gỡ Rối Visa 462",
+      "channel": "Event",
+      "label": "Attendees",
+      "value": 17,
+      "unit": "người",
+      "source": "Số liệu do Bảo My cung cấp",
+      "period": "10/05/2026",
+      "status": "Source-reported",
+      "description": "Kế hoạch 15–20 người tham gia.",
+      "projectId": "tlc-workshop-462"
+    },
     {
       "id": "ws-att",
       "brand": "The Lovely Cup",
