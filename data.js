@@ -408,6 +408,93 @@ window.PORTFOLIO_DATA = {
       "media": []
     },
     {
+      "id": "tlc-workshop-ai",
+      "title": "Đi Úc Không Loay Hoay – Workshop",
+      "brand": "The Lovely Cup",
+      "type": "Event",
+      "year": "2026",
+      "image": "assets/workshop/w03.jpg",
+      "tagline": "Workshop nhỏ · Tìm việc cùng AI · Lộ trình di trú",
+      "skills": [
+        "event",
+        "strategy"
+      ],
+      "published": true,
+      "case": {
+        "context": "Workshop nhỏ do The Lovely Cup O' Coffee Barista Academy phối hợp EduFuture Partners (EFP) tổ chức sáng Chủ Nhật 29/11/2026 (09:00–12:00) tại TLC, 90C Võ Thị Sáu, Q.1, TP.HCM. Dành cho người đã có hoặc sắp có visa 462 và đang chuẩn bị tìm việc, định hướng ở lại Úc. Phí 60.000đ/người (đã gồm nước uống), người tham dự mang laptop để thực hành.",
+        "problem": "Tạo một sự kiện nhỏ, đúng nhóm khách của TLC (du học sinh, người đi Úc theo diện 462) để vừa mang lại giá trị thiết thực, vừa tạo cơ hội tư vấn khóa barista.",
+        "insight": "Người chuẩn bị sang Úc lo nhất là tìm việc từ đâu, CV có cần chỉnh không và bước tiếp theo sau visa 462. Nội dung hữu ích thực tế sẽ thu hút hơn quảng bá khóa học trực tiếp.",
+        "strategy": "Đặt tên và thông điệp theo đúng nỗi lo của khách (\"Đi Úc không loay hoay\"), gom 3 chủ đề vào một buổi: tìm việc và viết CV cùng AI, lộ trình visa 462 → 482/491 cùng EFP, và kỹ năng barista nên luyện trước khi bay. Host là chị Trân Huỳnh (cựu học viên TLC, người xây dựng cộng đồng Giúp nhau đi Úc), diễn giả là chị Vickie Hoang (cố vấn di trú Úc, EFP, 8 năm kinh nghiệm).",
+        "execution": "Thiết kế poster và nội dung truyền thông, mở form đăng ký qua mã QR, tổ chức buổi workshop theo 3 phần: thực hành CV và cover letter bằng AI, hỏi đáp visa 482/491, chia sẻ kỹ năng barista.",
+        "results": "30/30 người tham dự; 5 lượt lead hỏi về khóa học du học barista của TLC.",
+        "learning": "Workshop quy mô nhỏ nhưng đúng đối tượng cho tỉ lệ tham dự đầy đủ và tạo được lead chất lượng cho khóa học.",
+        "contribution": "Vai trò: Marketing Executive của TLC, tham gia lên kế hoạch truyền thông và tổ chức workshop."
+      },
+      "metricGroup": "Đi Úc Không Loay Hoay",
+      "cover": {
+        "big": "30/30",
+        "label": "người tham dự · 5 lead khóa barista",
+        "kind": "ACTUAL"
+      },
+      "next": "Nhân rộng mô hình workshop nhỏ theo chủ đề (CV, visa, kỹ năng nghề) theo định kỳ để nuôi nguồn lead cho khóa học.",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/workshop/w01.jpg",
+          "caption": "Poster workshop \"Đi Úc không loay hoay\"",
+          "caption_en": "Workshop poster"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/w02.jpg",
+          "caption": "Toàn cảnh người tham dự cùng ban tổ chức",
+          "caption_en": "Attendees with the team"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/w03.jpg",
+          "caption": "Ảnh chung cả lớp tại TLC",
+          "caption_en": "Group photo at TLC"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/w04.jpg",
+          "caption": "Phần chia sẻ về kỹ năng Barista trước khi sang Úc",
+          "caption_en": "Sharing on barista skills before flying"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/w05.jpg",
+          "caption": "Slide: Kỹ năng Barista cần chuẩn bị trước khi sang Úc",
+          "caption_en": "Slide: barista skills to prepare before going to Australia"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/w06.jpg",
+          "caption": "Hỏi đáp trực tiếp với người tham dự",
+          "caption_en": "Live Q&A with attendees"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/w07.jpg",
+          "caption": "EFP chia sẻ về visa 482 (đúng/sai)",
+          "caption_en": "EFP on visa 482 (true/false quiz)"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/w08.jpg",
+          "caption": "Thực hành viết Cover letter xin việc Barista tại Úc",
+          "caption_en": "Hands-on: cover letter for a barista job in Australia"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/w09.jpg",
+          "caption": "Diễn giả chia sẻ kỹ năng Barista",
+          "caption_en": "Speaker on barista skills"
+        }
+      ]
+    },
+    {
       "id": "tlc-growth",
       "title": "TLC Paid Media & Nguồn học viên",
       "brand": "The Lovely Cup",
@@ -473,6 +560,34 @@ window.PORTFOLIO_DATA = {
     }
   ],
   "metrics": [
+    {
+      "id": "ws-att",
+      "brand": "The Lovely Cup",
+      "campaign": "Đi Úc Không Loay Hoay",
+      "channel": "Event",
+      "label": "Attendees",
+      "value": 30,
+      "unit": "người",
+      "source": "Số liệu do Bảo My cung cấp",
+      "period": "29/11/2026",
+      "status": "Source-reported",
+      "description": "30/30 chỗ của workshop được lấp đầy.",
+      "projectId": "tlc-workshop-ai"
+    },
+    {
+      "id": "ws-lead",
+      "brand": "The Lovely Cup",
+      "campaign": "Đi Úc Không Loay Hoay",
+      "channel": "Event",
+      "label": "Course leads",
+      "value": 5,
+      "unit": "lượt",
+      "source": "Số liệu do Bảo My cung cấp",
+      "period": "29/11/2026",
+      "status": "Source-reported",
+      "description": "Lead hỏi về khóa học du học barista của TLC.",
+      "projectId": "tlc-workshop-ai"
+    },
     {
       "id": "forms",
       "brand": "The Lovely Cup",
