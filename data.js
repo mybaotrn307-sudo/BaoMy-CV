@@ -151,8 +151,8 @@ window.PORTFOLIO_DATA = {
         "insight": "Người đăng ký đến từ nhiều nguồn; nguồn tự khai không đồng nghĩa với attribution quảng cáo.",
         "strategy": "Theo dõi số lượt gửi biểu mẫu, nguồn đăng ký và nhu cầu tư vấn.",
         "execution": "Tổng hợp biểu mẫu, phân loại nguồn và phân tích nhu cầu.",
-        "results": "122 lượt gửi biểu mẫu; 113 số điện thoại khác nhau; 63 lượt thể hiện nhu cầu tư vấn; 53 lượt tự khai Facebook.",
-        "learning": "Cần có cột check-in và quy tắc định danh lead để đánh giá chuyển đổi thực tế.",
+        "results": "122 lượt đăng ký; 119 người tham dự; 113 số điện thoại khác nhau; 63 lượt thể hiện nhu cầu tư vấn; 53 lượt tự khai Facebook.",
+        "learning": "Cần quy tắc định danh lead thống nhất để đối chiếu từ đăng ký, tham dự đến tư vấn.",
         "contribution": "Vai trò: thực hiện độc lập — một mình phụ trách từ lên kế hoạch, triển khai đến theo dõi và báo cáo kết quả.\n\nTự lên kế hoạch thu hút đăng ký, tổng hợp biểu mẫu, phân loại nguồn đăng ký và phân tích nhu cầu tư vấn. Đầu ra: bảng tổng hợp lead và báo cáo kết quả workshop."
       },
       "metricGroup": "Passport to Australia",
@@ -161,7 +161,7 @@ window.PORTFOLIO_DATA = {
         "label": "lượt gửi biểu mẫu · 113 số điện thoại khác nhau",
         "kind": "ACTUAL"
       },
-      "next": "Thêm cột check-in và quy tắc định danh lead để đo chuyển đổi từ đăng ký sang tham dự thực tế.",
+      "next": "Thống nhất quy tắc định danh lead để đo chuyển đổi từ đăng ký, tham dự đến tư vấn.",
       "media": [
         {
           "type": "image",
