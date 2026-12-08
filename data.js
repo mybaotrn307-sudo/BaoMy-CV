@@ -723,6 +723,99 @@ window.PORTFOLIO_DATA = {
       ]
     },
     {
+      "id": "tlc-dalatmilk-sponsor",
+      "title": "Hợp Tác Tài Trợ Dalatmilk × TLC",
+      "brand": "The Lovely Cup",
+      "type": "Partnership",
+      "year": "2026",
+      "image": "assets/workshop/dm03.jpg",
+      "tagline": "Đối tác tài trợ · Sáng tạo công thức · Sản xuất tư liệu",
+      "skills": [
+        "content",
+        "strategy"
+      ],
+      "published": true,
+      "case": {
+        "context": "Dalatmilk tài trợ sản phẩm cho hoạt động đào tạo của TLC (sữa thanh trùng nguyên chất Dalatmilk 950ml và sữa hạt TH true NUT 1 lít, tổng giá trị tài trợ 72,4 triệu đồng/năm theo hợp đồng). Đổi lại, Dalatmilk nhận quyền lợi về truyền thông, branding tại trung tâm, workshop và sự kiện, sản xuất tư liệu và các quyền lợi khác. Phần việc ở đây là sản xuất tư liệu và truyền thông để nghiệm thu với nhà tài trợ.",
+        "problem": "Hoàn thành quyền lợi truyền thông và tư liệu cho nhà tài trợ, đồng thời tạo nội dung đồ uống mới có sử dụng sản phẩm Dalatmilk cho TLC.",
+        "insight": "Công thức đồ uống thực tế vừa là tư liệu để nhà tài trợ dùng truyền thông, vừa là nội dung đào tạo và nội dung social có giá trị cho học viên của TLC.",
+        "strategy": "Phát triển một bộ công thức đồ uống dùng sữa tươi Dalatmilk (cà phê, matcha, dâu, caramel, tiramisu, mè đen, dừa…), quay chụp thành phẩm đồng bộ phong cách, rồi đăng trên các kênh social của TLC và tổng hợp vào báo cáo nghiệm thu.",
+        "execution": "Lên kịch bản quay chụp thành phẩm; phối hợp với trainers để sáng tạo công thức món nước; đăng post social để trả quyền lợi cho nhà tài trợ; tổng hợp toàn bộ vào báo cáo nghiệm thu gồm truyền thông, branding tại trung tâm, workshop, sự kiện và 10 công thức.",
+        "results": "10 công thức đồ uống sử dụng sữa tươi Dalatmilk, kèm bộ ảnh thành phẩm và báo cáo nghiệm thu quyền lợi tài trợ.",
+        "learning": "Hợp tác nhà tài trợ hiệu quả hơn khi quyền lợi được chuyển thành nội dung hữu ích cho học viên, thay vì chỉ là vị trí đặt logo.",
+        "contribution": "Vai trò: Marketing Executive của TLC.\n\nLên kịch bản quay chụp thành phẩm; đăng post social để trả quyền lợi cho nhà tài trợ; phối hợp trainers sáng tạo công thức món nước."
+      },
+      "metricGroup": "Hợp Tác Dalatmilk × TLC",
+      "cover": {
+        "big": "10",
+        "label": "công thức đồ uống sáng tạo cùng Dalatmilk",
+        "kind": "ACTUAL"
+      },
+      "next": "Mở rộng bộ công thức theo mùa và tiếp tục chuyển quyền lợi tài trợ thành nội dung đào tạo và social cho TLC.",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/workshop/dm01.jpg",
+          "caption": "Thành phẩm: Cafe Einspanner",
+          "caption_en": "Finished drink: Café Einspänner"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/dm02.jpg",
+          "caption": "Thành phẩm: Latte đường nâu",
+          "caption_en": "Finished drink: Brown Sugar Latte"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/dm03.jpg",
+          "caption": "Thành phẩm: Matcha Strawberry",
+          "caption_en": "Finished drink: Matcha Strawberry"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/dm04.jpg",
+          "caption": "Thành phẩm: Salted Caramel Latte",
+          "caption_en": "Finished drink: Salted Caramel Latte"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/dm05.jpg",
+          "caption": "Thành phẩm: Strawberry Latte",
+          "caption_en": "Finished drink: Strawberry Latte"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/dm06.jpg",
+          "caption": "Thành phẩm: Coffee kem ngậy",
+          "caption_en": "Finished drink: Creamy Coffee"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/dm07.jpg",
+          "caption": "Thành phẩm: Matcha Cold Whisk",
+          "caption_en": "Finished drink: Matcha Cold Whisk"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/dm08.jpg",
+          "caption": "Thành phẩm: Coffee Sesame Latte",
+          "caption_en": "Finished drink: Coffee Sesame Latte"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/dm09.jpg",
+          "caption": "Thành phẩm: Tiramisu Café",
+          "caption_en": "Finished drink: Tiramisu Café"
+        },
+        {
+          "type": "image",
+          "src": "assets/workshop/dm10.jpg",
+          "caption": "Thành phẩm: Mocha Coconut",
+          "caption_en": "Finished drink: Mocha Coconut"
+        }
+      ]
+    },
+    {
       "id": "tlc-growth",
       "title": "TLC Paid Media & Nguồn học viên",
       "brand": "The Lovely Cup",
@@ -788,6 +881,20 @@ window.PORTFOLIO_DATA = {
     }
   ],
   "metrics": [
+    {
+      "id": "dm-recipes",
+      "brand": "The Lovely Cup",
+      "campaign": "Hợp Tác Dalatmilk × TLC",
+      "channel": "Content",
+      "label": "Recipes developed",
+      "value": 10,
+      "unit": "công thức",
+      "source": "Báo cáo nghiệm thu TLC × Dalatmilk",
+      "period": "2026",
+      "status": "Source-reported",
+      "description": "Công thức đồ uống sử dụng sữa tươi Dalatmilk, có ảnh thành phẩm.",
+      "projectId": "tlc-dalatmilk-sponsor"
+    },
     {
       "id": "wsdm-att",
       "brand": "The Lovely Cup",
