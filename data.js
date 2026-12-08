@@ -724,26 +724,26 @@ window.PORTFOLIO_DATA = {
     },
     {
       "id": "tlc-dalatmilk-sponsor",
-      "title": "Hợp Tác Tài Trợ Dalatmilk × TLC",
+      "title": "TLC × Dalatmilk — Brand Partnership & Product Activation",
       "brand": "The Lovely Cup",
       "type": "Partnership",
       "year": "2026",
       "image": "assets/workshop/dm03.jpg",
-      "tagline": "Đối tác tài trợ · Sáng tạo công thức · Sản xuất tư liệu",
+      "tagline": "FMCG Marketing · Co-branding · Product Activation · Creative Production · Social Media · Partnership Marketing",
       "skills": [
         "content",
         "strategy"
       ],
       "published": true,
       "case": {
-        "context": "Dalatmilk tài trợ sản phẩm cho hoạt động đào tạo của TLC (sữa thanh trùng nguyên chất Dalatmilk 950ml và sữa hạt TH true NUT 1 lít, tổng giá trị tài trợ 72,4 triệu đồng/năm theo hợp đồng). Đổi lại, Dalatmilk nhận quyền lợi về truyền thông, branding tại trung tâm, workshop và sự kiện, sản xuất tư liệu và các quyền lợi khác. Phần việc ở đây là sản xuất tư liệu và truyền thông để nghiệm thu với nhà tài trợ.",
-        "problem": "Hoàn thành quyền lợi truyền thông và tư liệu cho nhà tài trợ, đồng thời tạo nội dung đồ uống mới có sử dụng sản phẩm Dalatmilk cho TLC.",
+        "context": "Dự án hợp tác thương hiệu giữa The Lovely Cup và Dalatmilk nhằm quảng bá sản phẩm Dalatmilk thông qua ứng dụng thực tế trong pha chế, sản xuất tư liệu sáng tạo và truyền thông đa kênh. Báo cáo nghiệm thu tổng hợp các hạng mục truyền thông trên website và Facebook, branding tại trung tâm, workshop và 10 công thức đồ uống.",
+        "problem": "Quảng bá sản phẩm Dalatmilk bằng cách đưa vào pha chế thực tế, đồng thời hoàn thành quyền lợi truyền thông cho nhà tài trợ.",
         "insight": "Công thức đồ uống thực tế vừa là tư liệu để nhà tài trợ dùng truyền thông, vừa là nội dung đào tạo và nội dung social có giá trị cho học viên của TLC.",
-        "strategy": "Phát triển một bộ công thức đồ uống dùng sữa tươi Dalatmilk (cà phê, matcha, dâu, caramel, tiramisu, mè đen, dừa…), quay chụp thành phẩm đồng bộ phong cách, rồi đăng trên các kênh social của TLC và tổng hợp vào báo cáo nghiệm thu.",
-        "execution": "Lên kịch bản quay chụp thành phẩm; phối hợp với trainers để sáng tạo công thức món nước; đăng post social để trả quyền lợi cho nhà tài trợ; tổng hợp toàn bộ vào báo cáo nghiệm thu gồm truyền thông, branding tại trung tâm, workshop, sự kiện và 10 công thức.",
-        "results": "10 công thức đồ uống sử dụng sữa tươi Dalatmilk, kèm bộ ảnh thành phẩm và báo cáo nghiệm thu quyền lợi tài trợ.",
+        "strategy": "Biến sản phẩm thành công thức đồ uống cụ thể, quay chụp thành phẩm đồng bộ phong cách và đăng tải trên các kênh social của TLC, để quyền lợi nhà tài trợ trở thành nội dung hữu ích cho học viên.",
+        "execution": "Quy trình 5 bước: (1) Lên ý tưởng và kịch bản quay chụp; (2) Phối hợp trainers phát triển công thức; (3) Sản xuất hình ảnh, video thành phẩm; (4) Đăng tải nội dung trên social media; (5) Thực hiện quyền lợi truyền thông cho nhà tài trợ.",
+        "results": "10 công thức đồ uống sáng tạo, bộ tư liệu hình ảnh và video sản phẩm, và nội dung truyền thông hợp tác thương hiệu.",
         "learning": "Hợp tác nhà tài trợ hiệu quả hơn khi quyền lợi được chuyển thành nội dung hữu ích cho học viên, thay vì chỉ là vị trí đặt logo.",
-        "contribution": "Vai trò: Marketing Executive của TLC.\n\nLên kịch bản quay chụp thành phẩm; đăng post social để trả quyền lợi cho nhà tài trợ; phối hợp trainers sáng tạo công thức món nước."
+        "contribution": "Creative: lên ý tưởng và kịch bản quay chụp sản phẩm.\n\nProduct: phối hợp với trainers sáng tạo 10 công thức đồ uống dùng sản phẩm Dalatmilk.\n\nContent: sản xuất hình ảnh, video thành phẩm.\n\nSocial & Sponsorship: xây dựng, đăng tải nội dung social và thực hiện quyền lợi truyền thông cho nhà tài trợ."
       },
       "metricGroup": "Hợp Tác Dalatmilk × TLC",
       "cover": {
@@ -892,7 +892,7 @@ window.PORTFOLIO_DATA = {
       "source": "Báo cáo nghiệm thu TLC × Dalatmilk",
       "period": "2026",
       "status": "Source-reported",
-      "description": "Công thức đồ uống sử dụng sữa tươi Dalatmilk, có ảnh thành phẩm.",
+      "description": "Công thức đồ uống sáng tạo cùng trainers, có ảnh thành phẩm.",
       "projectId": "tlc-dalatmilk-sponsor"
     },
     {
