@@ -383,3 +383,5 @@ img.broken{visibility:hidden}
 @media(max-width:900px){.fw-hero{grid-template-columns:1fr 1fr}}
 
 .fw-h3{grid-template-columns:repeat(3,1fr);margin-bottom:14px}.dk3{grid-template-columns:repeat(3,1fr)!important}.fw-seg td:first-child{white-space:nowrap}@media(max-width:900px){.fw-h3{grid-template-columns:1fr}.fw-seg td:first-child{white-space:normal}.fw-seg{font-size:12px}}
+
+.fw-g1 td.pos{color:#0E7A4B;font-weight:700}.fw-hero.fw-h3 b{font-size:38px}
