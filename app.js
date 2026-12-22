@@ -191,6 +191,28 @@ const YR={sp:[66.12,28.46,60.29,55.10,62.84,56.34,59.30,87.83,57.33,53.72,58.09,
 function yrSVG(m){const t=FW[lang]||FW.vi,d=YR[m],mx=Math.max(...d)*1.18,g=76,x0=50,bw=50,fm=v=>m==='sp'?fwF(v,1):fwF(v);
 return `<svg class="fw-yrs" viewBox="0 0 1000 310"><rect x="${x0+5*g-12}" y="14" width="${2*g}" height="250" rx="14" fill="#EEF3FF"/><text x="${x0+5*g+g-12}" y="32" text-anchor="middle" font-size="11" font-weight="700" fill="#1F4BFF">${t.an_hl}</text><line x1="30" x2="970" y1="262" y2="262" stroke="#DBE3FF" stroke-width="2"/>${d.map((v,i)=>{const h=v/mx*200,hl=i===5||i===6;return `<g><rect x="${x0+i*g}" y="${262-h}" width="${bw}" height="${h}" rx="9" fill="${hl?'#1F4BFF':'#B5C5FF'}"><title>T${i+1}: ${fm(v)}</title></rect><text x="${x0+i*g+bw/2}" y="${262-h-8}" text-anchor="middle" font-size="12" font-weight="700" fill="#0F1B4D">${fm(v)}</text><text x="${x0+i*g+bw/2}" y="284" text-anchor="middle" font-size="12.5" fill="#5a6590">T${i+1}${i===11?'*':''}</text></g>`}).join('')}</svg>`}
 window.fwYr=function(btn,m){const b=btn.closest('.fw');b.querySelector('.fw-yc').innerHTML=yrSVG(m);b.querySelectorAll('.fw-yb button').forEach(x=>x.classList.toggle('on',x===btn))};
+
+const GP=n=>`assets/gob/${String(n).padStart(2,'0')}.jpg`,GS=Array.from({length:12},(_,k)=>k===0?[0,1]:k===11?[22,0]:[2*k,2*k+1]);
+function gobRender(b,s){const [l,r]=GS[s],L=b.querySelector('.fb-l'),R=b.querySelector('.fb-r'),bk=b.querySelector('.fb-bk');
+[[L,l],[R,r]].forEach(([e,n])=>{const im=e.querySelector('img');if(n){im.src=GP(n);e.style.visibility='visible'}else{e.style.visibility='hidden'}});
+bk.style.setProperty('--sx',s===0?'-25%':s===11?'25%':'0%');b.dataset.s=s;
+b.querySelector('.fb-n').textContent=(l&&r?`${l}–${r}`:(l||r))+' / 22';
+b.querySelector('.fb-dots').innerHTML=GS.map((_,k)=>`<u class="${k===s?'on':''}" onclick="gobGo(this,${k})"></u>`).join('');
+[s-1,s+1].forEach(k=>{if(GS[k])GS[k].forEach(n=>{if(n){const i=new Image();i.src=GP(n)}})})}
+window.gobInit=function(){document.querySelectorAll('.fb:not([data-i])').forEach(b=>{b.dataset.i=1;gobRender(b,0)})};
+window.gobGo=function(el,k){const b=el.closest('.fb');gobRender(b,k)};
+window.gobFlip=function(el,d){const b=el.closest('.fb');if(b.dataset.busy)return;const s=+b.dataset.s,t=s+d;if(t<0||t>11)return;b.dataset.busy=1;
+const lf=b.querySelector('.fb-leaf'),fr=lf.querySelector('.fb-f img'),bc=lf.querySelector('.fb-b img'),L=b.querySelector('.fb-l'),R=b.querySelector('.fb-r'),bk=b.querySelector('.fb-bk');
+const done=()=>{lf.style.display='none';delete b.dataset.busy;gobRender(b,t)};
+bk.style.setProperty('--sx',t===0?'-25%':t===11?'25%':'0%');
+if(d>0){const [l2,r2]=GS[t],[l1,r1]=GS[s];fr.src=GP(r1);bc.src=GP(l2);lf.className='fb-leaf fb-fw';lf.style.display='block';
+const ri=R.querySelector('img');if(r2){ri.src=GP(r2);R.style.visibility='visible'}else R.style.visibility='hidden';
+lf.animate([{transform:'rotateY(0deg)'},{transform:'rotateY(-180deg)'}],{duration:650,easing:'ease-in-out'}).onfinish=done}
+else{const [l2,r2]=GS[t],[l1,r1]=GS[s];fr.src=GP(l1);bc.src=GP(r2);lf.className='fb-leaf fb-bw';lf.style.display='block';
+const li=L.querySelector('img');if(l2){li.src=GP(l2);L.style.visibility='visible'}else L.style.visibility='hidden';
+lf.animate([{transform:'rotateY(0deg)'},{transform:'rotateY(180deg)'}],{duration:650,easing:'ease-in-out'}).onfinish=done}};
+window.gobKey=function(e,b){if(e.key==='ArrowRight')gobFlip(b.querySelector('.fb-nx'),1);else if(e.key==='ArrowLeft')gobFlip(b.querySelector('.fb-pv'),-1);else if(e.key==='Escape')b.classList.remove('fb-full')};
+window.gobFull=function(el){el.closest('.fb').classList.toggle('fb-full')};
 const FW={vi:{
 tag_hero:'01 · KẾT QUẢ TỐI ƯU · META ADS · T6–T7/2026',hero:[['+31,4%','Số cuộc trò chuyện','Nhóm quảng cáo hiệu quả nhất'],['−13,1%','Chi phí mỗi cuộc','Nhóm quảng cáo hiệu quả nhất'],['−9,9%','Chi phí mỗi cuộc','Toàn chiến dịch chủ lực']],
 hero_n:'Tăng số cuộc trò chuyện 31,4% trong nhóm quảng cáo hiệu quả nhất và giảm 13,1% chi phí mỗi cuộc, nhờ phân tích đối tượng và chuyển ngân sách. Số cuộc trò chuyện của nhóm được tính ngược từ chi tiêu và chi phí mỗi cuộc trong báo cáo Meta.',
@@ -324,7 +346,9 @@ o+=`<section class="fw">${H(t.tag_in,t.h_in,t.s_in,t.pill_in)}<div class="fw-r2"
 if(p.id==='CP003'){const en=lang==='en';o+=`<section class="fw">${H(en?'LOCAL MARKETING · SALA OPENING':'LOCAL MARKETING · KHAI TRƯƠNG SALA','')}<div class="fw-hero fw-h3">${[['67.452','Meta Impressions'],['811.973đ',en?'Ad spend':'Chi phí quảng cáo'],['12.038đ','CPM']].map(r=>`<div><b>${r[0]}</b><span>${r[1]}</span></div>`).join('')}</div><p class="fw-n">${en?'Meta Ads for the Sala opening. CPM = spend divided by impressions, times 1,000.':'Meta Ads khai trương Sala. CPM = chi phí chia impressions, nhân 1.000.'}</p></section>`}
 if(p.id==='CP001'){const w=[100,78,58,40],c=['#8FA6FF','#5B7CFF','#1F4BFF','#fff'];
 o+=`<section class="fw">${H(t.tag_rn,t.h_rn,t.s_rn)}<div class="fw-r2"><div class="fw-fun">${t.rn.map((r,i)=>`<div class="fw-fl${i===3?' ghost':''}" style="width:${w[i]}%;margin-left:${(100-w[i])/2}%;background:${c[i]}"><b>${E(r[0])}${i<3?` · ${E(r[1])}`:''}</b><small>${E(r[2])}</small></div>`).join('')}</div><div class="fw-kw">${t.rnc.map(r=>`<div class="fw-k" style="border-color:#1F4BFF"><b style="color:#1F4BFF">${E(r)}</b></div>`).join('')}</div></div><p class="fw-n">${t.n_rn}</p></section>`}
-if(p.id==='CP002'){o+=TR(t.tag_gt,t.h_gt,t.s_gt,t.pill_rj,t.gt,t.n_gt);
+if(p.id==='CP002'){const en=lang==='en',L=(v,e)=>en?e:v;
+o+=`<section class="fw">${H(L('PROPOSAL GỐC · F&B MARKETING','ORIGINAL PROPOSAL · F&B MARKETING'),L('Lật từng trang proposal tiếng Anh gửi đối tác','Flip through the English proposal sent to the partner'),L('Proposal F&B Marketing của GOBRANDING, 22 trang. Mình lập bản tiếng Anh và trực tiếp đàm phán với đối tác. Bảng giá và thông tin liên hệ của công ty đã được che.','GOBRANDING F&B Marketing proposal, 22 pages. I prepared the English version and negotiated directly with the partner. Pricing and company contact details are masked.'))}<div class="fb" tabindex="0" data-s="0" onkeydown="gobKey(event,this)"><div class="fb-bar"><b>${L('Proposal F&B Marketing','F&B Marketing Proposal')}</b><span><button type="button" onclick="gobFull(this)">⤢ ${L('Toàn màn hình','Full screen')}</button> <a href="assets/gob/GOB_Proposal_FB_Marketing_public.pdf" target="_blank" rel="noopener">⤓ PDF</a></span></div><div class="fb-bk"><div class="fb-pg fb-l"><img alt=""></div><div class="fb-pg fb-r"><img alt=""></div><div class="fb-leaf"><div class="fb-f"><img alt=""></div><div class="fb-b"><img alt=""></div></div><button type="button" class="fb-ar fb-pv" aria-label="Prev" onclick="gobFlip(this,-1)">‹</button><button type="button" class="fb-ar fb-nx" aria-label="Next" onclick="gobFlip(this,1)">›</button></div><div class="fb-ct"><span class="fb-n"></span><i class="fb-dots"></i></div></div></section>`;
+o+=TR(t.tag_gt,t.h_gt,t.s_gt,t.pill_rj,t.gt,t.n_gt);
 o+=`<section class="fw">${H(t.tag_gb,t.h_gb,t.s_gb,t.pill_gb)}<div class="fw-pl">${t.gb.map((g,i)=>`<div class="fw-pn"><i>${i+1}</i><b>${E(g[0])}</b><em>${E(g[1])}</em><span>${E(g[2])}</span></div>`).join('<div class="fw-ar">→</div>')}</div><div class="fw-lq"><div class="fw-lq1"><i style="width:100%"></i><span>${lang==='en'?'100 leads':'100 lead'}</span></div><div class="fw-lq1"><i style="width:40%;background:#0F1B4D"></i><span>${lang==='en'?'40 qualified':'40 đạt chuẩn'}</span></div></div><p class="fw-n">${t.n_gb}</p></section>`}
 return o}
 function panelHTML(p){const c=p.cover||{big:'—',label:'',kind:'REVIEW'},cv=COVER[p.id]||{c:'#1B4EF5',pos:'50% 50%'},cm=metrics.filter(m=>m.projectId===p.id);
@@ -335,7 +359,7 @@ return `<div class="dbanner" style="background-color:${cv.c};background-image:li
 ${cm.length&&p.id!=='tlc-growth'&&p.id!=='CP003'?`<h4>${x('dp_metrics')}</h4><div class="case-metrics">${cm.map(metricCard).join('')}</div>`:''}${p.id==='passport'?bdHTML():''}${fwHTML(p)}${p.id==='CP003'?seoHTML():''}
 ${hasMedia(p)?`<h4>${x('dp_proof')} <small>· ${x('dp_proof_s')}</small></h4>${mediaHTML(p)}`:''}
 <details class="dfull"><summary>${x('dp_full')}</summary><div class="dstory">${full}</div></details></div>`}
-function afterPanel(){const s=document.getElementById('story'),bar=document.getElementById('storyBar');
+function afterPanel(){window.gobInit&&gobInit();const s=document.getElementById('story'),bar=document.getElementById('storyBar');
 if(s&&bar){const up=()=>{const max=s.scrollWidth-s.clientWidth;bar.style.width=Math.max(12,max>0?100*(s.scrollLeft+s.clientWidth)/s.scrollWidth:100)+'%'};s.addEventListener('scroll',up,{passive:true});up()}
 document.querySelectorAll('#casePanel .bd .bar i,.dashboard .bd .bar i').forEach(i=>requestAnimationFrame(()=>requestAnimationFrame(()=>{i.style.width=i.dataset.w+'%'})));observe()}
 function mountPanel(p){document.getElementById('casePanel')?.remove();const grid=document.getElementById('projectGrid');if(!grid)return;
