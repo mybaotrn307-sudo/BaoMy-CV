@@ -833,15 +833,15 @@ window.PORTFOLIO_DATA = {
         "problem": "Giữ chi phí mỗi tin nhắn Facebook dưới khoảng 100.000đ, trong khi mở rộng sang Hà Nội, Đà Nẵng và thử thêm kênh mới.",
         "insight": "Cách đọc từ số liệu: người tìm hiểu khóa học chủ yếu 18–34 tuổi (khoảng 60% trong T6), nữ chiếm 63–70%; TP.HCM chiếm 65–66% ngân sách Facebook, Hà Nội 24–25%. Trong khảo sát nguồn, người quen giới thiệu chiếm 42%, nên quảng cáo vừa cần kéo tin nhắn vừa cần củng cố niềm tin.",
         "strategy": "Facebook chia 3 nhóm đối tượng du học sinh (G1–G3) để so sánh chi phí/tin nhắn; Google dẫn về Zalo hoặc hotline; thử TikTok trong T7 với ngân sách khoảng 5 triệu.",
-        "execution": "Đầu T6 một số bài có chi phí/tin nhắn cao nên điều chỉnh content để kéo chi phí xuống. T7 giảm ngân sách nhóm G2, G3 khi chi phí/tin nhắn vượt 100k, tăng tỷ trọng cho G1 (từ 34% lên 48% ngân sách, khoảng 72k/tin nhắn). Cuối T7 bàn giao: quảng cáo đang chạy, nhóm đối tượng, mẫu hiệu quả và chi tiêu.",
-        "results": "Tổng T6+T7: 117,4 triệu đ chi quảng cáo, 1.130 tin nhắn Facebook, chi phí mỗi tin nhắn giảm 10,6% (95.168đ → 85.068đ). T6: tổng 62.419.669đ (Facebook 56.339.580đ → 592 tin nhắn, ~95.168đ/tin nhắn; Google 6.080.089đ → 132 chuyển đổi). T7: tổng 54.958.515đ (Facebook 45.766.494đ → 538 tin nhắn theo bảng địa điểm, ~85.068đ/tin nhắn; TikTok 5.020.671đ; Google 4.171.350đ). Phí quản lý 20% tính riêng. Khảo sát nguồn học viên (134 phản hồi, 11/07–14/10/2026): giới thiệu 56, Facebook Ads 29, TikTok 23, Google 9.",
+        "execution": "Đầu T6 một số bài có chi phí/tin nhắn cao nên điều chỉnh content để kéo chi phí xuống. T7 giảm ngân sách nhóm G2, G3 khi chi phí/tin nhắn vượt 100k, tăng tỷ trọng cho G1 (từ 34% lên 48% ngân sách, khoảng 72k/tin nhắn).",
+        "results": "Phân tích dữ liệu Meta Ads 01/01–22/12/2026: 673,7 triệu đ chi tiêu, 9.922 cuộc trò chuyện, chi phí trung bình 67.895đ mỗi cuộc. Phần trực tiếp tối ưu T6–T7/2026: chiến dịch chủ lực giảm 9,9% chi phí mỗi cuộc trò chuyện (95.173đ → 85.705đ) sau khi tăng tỷ trọng ngân sách nhóm hiệu quả nhất từ 34% lên 48%. Khảo sát nguồn học viên (134 phản hồi, 11/07–14/10/2026): giới thiệu 41,8%, Facebook Ads 21,6%, TikTok 17,2%.",
         "learning": "Con số 114 học viên T6 là tổng toàn trung tâm, không phải học viên do quảng cáo mang về. Tỉ lệ từ tin nhắn đến đăng ký chỉ là ước tính (~0,9% cho T7): chỉ có một tháng trùng giữa báo cáo quảng cáo và khảo sát, và học viên tự khai nguồn.",
-        "contribution": "Vai trò: thực hiện độc lập — trực tiếp chạy quảng cáo.\n\nTrực tiếp chạy và tối ưu quảng cáo Facebook, Google, TikTok; theo dõi chi phí và tin nhắn theo nhóm đối tượng và địa điểm; lập báo cáo T6, T7/2026 và bàn giao. Đầu ra: hai báo cáo digital tháng và bản bàn giao quảng cáo."
+        "contribution": "Vai trò: triển khai và tối ưu quảng cáo T6–T7/2026, phân tích dữ liệu cả năm.\n\nTriển khai và tối ưu quảng cáo Facebook, Google, tham gia thử nghiệm TikTok; theo dõi chi phí, cuộc trò chuyện và ngân sách theo nhóm đối tượng, thị trường; phân tích dữ liệu Meta Ads năm 2026 và chất lượng lead để đề xuất cải thiện chuyển đổi."
       },
       "metricGroup": "TLC Paid Media & Nguồn học viên",
       "cover": {
-        "big": "117M",
-        "label": "VND chi paid ads T6–T7/2026 (chưa gồm phí quản lý)",
+        "big": "673,7M",
+        "label": "VND chi Meta Ads được phân tích, 01/01–22/12/2026",
         "kind": "ACTUAL"
       },
       "next": "Gắn mã theo dõi (UTM, câu hỏi nguồn bắt buộc trong form) để tính tỉ lệ từ tin nhắn đến học viên theo từng nhóm quảng cáo thay vì ước tính.",
