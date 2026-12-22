@@ -16,7 +16,7 @@ const img=(src,cls='',alt='')=>src?`<img class="${cls}" src="${E(src)}" alt="${E
 const projects=[...(D.projects||[]),...(H.projects||[])].filter(x=>x.published!==false);
 const experiences=[...(H.experience||[]),...(D.experience||[])].filter(x=>x.published!==false).sort((a,b)=>(a.order||0)-(b.order||0));
 const skills=D.skills||[];
-const metrics=[...(D.metrics||[]),...(H.metrics||[])];
+const metrics=[...(D.metrics||[]),...(H.metrics||[])].filter(m=>{const q=[...(D.projects||[]),...(H.projects||[])].find(x=>x.id===m.projectId);return !q||q.published!==false});
 const brands=[...new Set(projects.map(p=>p.brand))];
 const shortBrand=b=>String(b).split(' · ')[0];
 const M=id=>metrics.find(m=>m.id===id);

@@ -387,7 +387,7 @@ window.PORTFOLIO_DATA = {
         "ads",
         "analytics"
       ],
-      "published": true,
+      "published": false,
       "case": {
         "context": "Báo cáo quảng cáo TLC ngày 01/04/2026.",
         "problem": "Tổng hợp chi tiêu và kết quả trên nền tảng quảng cáo.",
