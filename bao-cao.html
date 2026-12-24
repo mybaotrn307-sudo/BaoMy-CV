@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0b1f65">
+<title>Báo cáo cuối kỳ Digital Marketing 2026 | Bảo My</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html,body{height:100%;margin:0}
+body{font-family:'DM Sans',system-ui,sans-serif;background:#0b1f65;color:#fff;display:flex;flex-direction:column}
+.gate{flex:1;display:grid;place-items:center;padding:24px;background:radial-gradient(900px 500px at 80% -10%,#1f4bff55,transparent),#0b1f65}
+.card{width:min(440px,100%);background:#fff;color:#141a3a;border-radius:18px;padding:30px 28px 26px;border-bottom:5px solid #E8552B;box-shadow:0 20px 60px #0006}
+.eyebrow{font-size:11px;letter-spacing:.14em;font-weight:700;color:#1F4BFF}
+h1{font-family:'Playfair Display',Georgia,serif;font-size:27px;line-height:1.2;margin:8px 0 10px}
+p{margin:0 0 16px;color:#59628a;font-size:14px;line-height:1.55}
+label{display:block;font-size:12px;font-weight:600;margin-bottom:6px}
+.row{display:flex;gap:8px}
+input{flex:1;min-width:0;font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid #cfd6ee;border-radius:10px;outline:none}
+input:focus{border-color:#1F4BFF;box-shadow:0 0 0 3px #1f4bff22}
+button{font:inherit;font-weight:700;border:0;border-radius:10px;padding:0 20px;background:#1F4BFF;color:#fff;cursor:pointer}
+button:disabled{opacity:.6;cursor:wait}
+.err{min-height:20px;margin:10px 0 0;font-size:13px;color:#C2371A}
+.back{display:inline-block;margin-top:14px;font-size:13px;color:#1F4BFF;text-decoration:none}
+.bar{display:none;align-items:center;justify-content:space-between;gap:12px;padding:8px 16px;background:#0F1B4D;font-size:13px}
+.bar a,.bar button{color:#fff;text-decoration:none;background:#ffffff1f;border-radius:99px;padding:6px 14px;font-size:12px;font-weight:600}
+iframe{display:none;flex:1;width:100%;border:0;background:#f4f6fd}
+body.open .gate{display:none}body.open .bar{display:flex}body.open iframe{display:block}
+</style>
+</head>
+<body>
+<div class="bar"><a href="index.html">← Về portfolio</a><span>Báo cáo cuối kỳ · Digital Marketing 2026</span><button id="lock" type="button">Khoá lại</button></div>
+<main class="gate">
+<form class="card" id="f" autocomplete="off">
+<span class="eyebrow">BÁO CÁO RIÊNG TƯ</span>
+<h1>Báo cáo cuối kỳ Digital Marketing 2026</h1>
+<p>Phần này chứa số liệu thật của dự án nên được khoá bằng mật khẩu. Nhập mật khẩu mà Bảo My đã gửi để xem.</p>
+<label for="pw">Mật khẩu</label>
+<div class="row"><input id="pw" type="password" inputmode="text" autocomplete="off" autofocus required><button id="go" type="submit">Mở</button></div>
+<div class="err" id="err" role="alert"></div>
+<a class="back" href="index.html">← Về portfolio</a>
+</form>
+</main>
+<iframe id="fr" title="Báo cáo cuối kỳ Digital Marketing 2026" sandbox="allow-scripts"></iframe>
+<script>
+(function(){
+var f=document.getElementById('f'),pw=document.getElementById('pw'),err=document.getElementById('err'),go=document.getElementById('go'),fr=document.getElementById('fr'),fails=0,blob=null;
+function b64(s){var r=atob(s),u=new Uint8Array(r.length);for(var i=0;i<r.length;i++)u[i]=r.charCodeAt(i);return u}
+async function open(pass){
+ if(!blob){var r=await fetch('assets/report/report.enc.json',{cache:'no-cache'});if(!r.ok)throw new Error('load');blob=await r.json()}
+ var km=await crypto.subtle.importKey('raw',new TextEncoder().encode(pass),'PBKDF2',false,['deriveKey']);
+ var key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:b64(blob.salt),iterations:blob.it,hash:'SHA-256'},km,{name:'AES-GCM',length:256},false,['decrypt']);
+ var pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(blob.iv),additionalData:new TextEncoder().encode('tlc-report-v1')},key,b64(blob.ct));
+ return new TextDecoder().decode(pt);
+}
+f.addEventListener('submit',async function(e){
+ e.preventDefault();err.textContent='';go.disabled=true;go.textContent='…';
+ try{
+  if(!window.crypto||!crypto.subtle)throw new Error('nocrypto');
+  var html=await open(pw.value.trim());
+  fr.srcdoc=html;document.body.classList.add('open');pw.value='';
+ }catch(x){
+  fails++;
+  err.textContent=(x.message==='nocrypto')?'Trình duyệt cần mở bằng https để giải mã.':(x.message==='load')?'Không tải được báo cáo, thử tải lại trang.':'Sai mật khẩu, thử lại nhé.';
+  if(fails>=3){await new Promise(function(r){setTimeout(r,Math.min(8000,fails*1500))})}
+ }
+ go.disabled=false;go.textContent='Mở';
+});
+document.getElementById('lock').addEventListener('click',function(){fr.srcdoc='';document.body.classList.remove('open');pw.focus()});
+})();
+</script>
+</body>
+</html>
