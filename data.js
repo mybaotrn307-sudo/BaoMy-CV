@@ -1130,7 +1130,7 @@ window.PORTFOLIO_DATA = {
       "source": "Báo cáo digital TLC T6/2026",
       "period": "01–30/06/2026",
       "status": "Source-reported",
-      "description": "Facebook + Google; chưa gồm phí quản lý 20%.",
+      "description": "Facebook + Google.",
       "projectId": "tlc-growth"
     },
     {
@@ -1144,7 +1144,7 @@ window.PORTFOLIO_DATA = {
       "source": "Báo cáo digital TLC T7/2026",
       "period": "01–31/07/2026",
       "status": "Source-reported",
-      "description": "Facebook + TikTok + Google; chưa gồm phí quản lý 20%.",
+      "description": "Facebook + TikTok + Google.",
       "projectId": "tlc-growth"
     },
     {

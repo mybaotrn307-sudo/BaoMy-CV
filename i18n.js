@@ -161,7 +161,7 @@ window.I18N = {
         contribution:'Creative: developed the concept and shoot script.\n\nProduct: worked with trainers to create 10 drink recipes using Dalatmilk products.\n\nContent: produced the finished photo and video assets.\n\nSocial & Sponsorship: built and published social content and delivered the sponsor\'s communication benefits.',
         learning:'Sponsor partnerships work better when benefits are turned into content that is useful for students, not just logo placements.' },
       next:'Extend the recipe set seasonally and keep turning sponsor benefits into training and social content for TLC.' },
-    'tlc-growth':{ title:'TLC Paid Media & Enrollment Sources', tagline:'Facebook · Google · TikTok · Jun–Jul 2026', type:'Paid Ads / Reporting', coverLabel:'VND paid ads spend Jun–Jul 2026 (excl. management fee)',
+    'tlc-growth':{ title:'TLC Paid Media & Enrollment Sources', tagline:'Facebook · Google · TikTok · Jun–Jul 2026', type:'Paid Ads / Reporting', coverLabel:'VND paid ads spend Jun–Jul 2026',
       case:{ context:'Ran paid ads for The Lovely Cup (barista training; main audience is students heading to Australia) on Facebook, Google and TikTok in June and July 2026, across HCMC, Hanoi and Da Nang.',
         problem:'Keep Facebook cost per message under roughly 100,000 VND while expanding to Hanoi and Da Nang and testing a new channel.',
         insight:'My reading of the data: people researching the course are mostly 18–34 (about 60% in June) and 63–70% female; HCMC took 65–66% of Facebook spend and Hanoi 24–25%. In the source survey, word of mouth accounts for 42% of registrations, so ads need to build trust as well as drive messages.',
