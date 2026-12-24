@@ -412,3 +412,20 @@ img.broken{visibility:hidden}
 .tp-ot{display:flex;gap:8px;align-items:center;padding:12px 16px;border-bottom:1px solid #DBE3FF;flex-wrap:wrap}.tp-ot button{border:1px solid #CFD9FF;background:#fff;color:#1F4BFF;font:700 12.5px 'DM Sans',sans-serif;border-radius:99px;padding:6px 14px;cursor:pointer}.tp-ot button.on{background:#1F4BFF;color:#fff}.tp-ot span{margin-left:auto;font-size:12px;color:#6b7aa6}.tp-ot .tp-x{margin-left:6px;border-radius:50%;width:34px;height:34px;padding:0}
 .tp-os{flex:1;overflow:auto;background:#EEF1FB;text-align:center}.tp-os img{width:100%;max-width:1100px;cursor:zoom-in;display:block;margin:0 auto}.tp-os img.z{max-width:none;width:2300px;cursor:zoom-out;margin:0}
 @media(max-width:900px){.tp-ph,.tp-gr{grid-template-columns:60px repeat(9,1fr)}.tp-ph div{font-size:9.5px;padding:6px}.tp-gr em{padding:7px 0;font-size:11px}.tp-ph b{font-size:10px}}
+
+/* Excel viewer trong case */
+.xl-gate{display:flex;gap:8px;max-width:460px;margin:10px 0 0}
+.xl-gate input{flex:1;min-width:0;font:inherit;padding:11px 14px;border:1.5px solid #cfd6ee;border-radius:10px}
+.xl-gate button{font:inherit;font-weight:700;border:0;border-radius:10px;padding:0 18px;background:#1F4BFF;color:#fff;cursor:pointer}
+.xl-gate button:disabled{opacity:.6}
+.xl-err{min-height:18px;margin-top:8px;font-size:13px;color:#C2371A}
+.xl-tb{display:flex;gap:10px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;margin-bottom:10px}
+.xl-tabs{display:flex;flex-wrap:wrap;gap:6px;flex:1}
+.xl-tabs button,.xl-act button{font:inherit;font-size:12px;font-weight:600;border:1px solid #cfd6ee;background:#fff;color:#1F2A5C;border-radius:99px;padding:6px 12px;cursor:pointer}
+.xl-tabs button.on{background:#0F1B4D;color:#fff;border-color:#0F1B4D}
+.xl-act{display:flex;gap:6px}.xl-act .xl-dl{background:#1F4BFF;color:#fff;border-color:#1F4BFF}
+.xl-body{max-height:520px;overflow:auto;border:1px solid #dfe5f7;border-radius:12px;background:#fff}
+.xl-body table{border-collapse:collapse;font-size:12px;color:#1b2347}
+.xl-body td{border:1px solid #eef1fb;padding:4px 8px;white-space:nowrap;vertical-align:top}
+.xl-fr{width:100%;height:560px;border:0;display:block;background:#f4f6fd}
+.xl-gate[hidden],.xl-view[hidden]{display:none}
